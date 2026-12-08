@@ -8,7 +8,9 @@ I enjoy building data-driven solutions at the intersection of artificial intelli
 
 | Project | Focus |
 |---|---|
+| AI Analytics Assistant | Conversational data analysis, LLM, RAG, FastAPI and SQL (private repository) |
 | [BVC Portfolio Optimization](https://github.com/HamzaSabbar/portfolio-optimization-bvc) | Machine learning, constrained allocation and scenario simulation |
+| AquaMaroc Data Pipeline | Hydrological and weather data, Airflow, ETL and PostgreSQL (overview only) |
 | [Generative AI Lab](https://github.com/HamzaSabbar/TP-GenAI) | PyTorch, autoencoders, VAE, GAN and sequence modelling |
 | [Tout en Un](https://github.com/HamzaSabbar/tout-en-un) | EdTech platform, Next.js, TypeScript, PostgreSQL |
 
@@ -20,7 +22,7 @@ I enjoy building data-driven solutions at the intersection of artificial intelli
 
 ## Academic practice
 
-- Distributed systems: [multithreading](https://github.com/HamzaSabbar/TP1_Multithreading), [sockets](https://github.com/HamzaSabbar/TP2_SocketS), [RMI](https://github.com/HamzaSabbar/TP3_RMI), [SOAP](https://github.com/HamzaSabbar/TP4), [REST](https://github.com/HamzaSabbar/TP5_WebServiceREST), [FastAPI](https://github.com/HamzaSabbar/TP-6-fastAPI).
-- NoSQL: [MongoDB CRUD](https://github.com/HamzaSabbar/TP2-NoSQL), [aggregation](https://github.com/HamzaSabbar/TP3-NoSQL).
+- [Distributed Systems Labs](https://github.com/HamzaSabbar/TP5_WebServiceREST) — multithreading, TCP/UDP sockets, RMI, SOAP, REST, and FastAPI.
+- [MongoDB Labs](https://github.com/HamzaSabbar/TP3-NoSQL) — CRUD and aggregation notebooks.
 
 [Portfolio website](https://hamzasabbar.github.io) · [LinkedIn](https://www.linkedin.com/in/hamza-sabbar-1428a1284/)
